@@ -10,17 +10,17 @@
     ],
     "require": {
         "php": ">=8.4 <8.6",
-        "kinetis/framework": "dev-main",
-        "kinetis/queue": "dev-main",
-        "kinetis/persistence": "dev-main",
-        "kinetis/database-bridge": "dev-main",
+        "kinetis/framework": "^1.36.1",
+        "kinetis/queue": "^1.10.6",
+        "kinetis/persistence": "^1.7.1",
+        "kinetis/database-bridge": "^1.5.2",
         "dragonmantank/cron-expression": "^3.6.1",
         "psr/log": "^3.0.2"
     },
     "require-dev": {
         "infection/infection": "^0.35.15",
-        "kinetis/migrations": "dev-main",
-        "kinetis/queue-sql": "dev-main",
+        "kinetis/migrations": "^1.5.4",
+        "kinetis/queue-sql": "^1.7.2",
         "phpstan/phpstan": "^2.4.0",
         "phpunit/phpunit": "^13.5.1",
         "vimeo/psalm": "^7.29.0"
@@ -48,32 +48,6 @@
             "discovery": "Kinetis\\Scheduler\\ScheduleRegistry"
         }
     },
-    "repositories": [
-        {
-            "type": "path",
-            "url": "../queue-sql"
-        },
-        {
-            "type": "path",
-            "url": "../migrations"
-        },
-        {
-            "type": "path",
-            "url": "../framework"
-        },
-        {
-            "type": "path",
-            "url": "../queue"
-        },
-        {
-            "type": "path",
-            "url": "../persistence"
-        },
-        {
-            "type": "path",
-            "url": "../database-bridge"
-        }
-    ],
     "config": {
         "sort-packages": true,
         "allow-plugins": {
